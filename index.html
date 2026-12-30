@@ -3,237 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Mechanical engineering portfolio of Solel Marques, UC Berkeley Class of 2028: robotics, precision mechanical design and embedded hardware.">
+<title>Solel Marques | Engineering Portfolio</title>
+<meta name="description" content="Mechanical engineering portfolio of Solel Marques, UC Berkeley Class of 2028: subsea and surgical hardware, robotics, enclosures, analysis and test.">
+<meta name="theme-color" content="#0c0d0f">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Solel Marques | Engineering Portfolio">
-<meta property="og:description" content="Mechanical engineering portfolio of Solel Marques, UC Berkeley Class of 2028: robotics, precision mechanical design and embedded hardware.">
+<meta property="og:description" content="Mechanical engineering portfolio of Solel Marques, UC Berkeley Class of 2028: subsea and surgical hardware, robotics, enclosures, analysis and test.">
+<meta property="og:url" content="https://solelmarques-del.github.io/">
+<meta property="og:image" content="https://solelmarques-del.github.io/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<style>:root{color-scheme:light dark}img{max-width:100%}</style>
-<title>Solel Marques | Engineering Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{
-  --ground:#F1F0EC; --surface:#FFFFFF; --ink:#191B1C; --ink-2:#41454A;
-  --muted:#6E6B64; --rule:#D5D2C9; --rule-2:#E4E2DB; --accent:#9A7A15; --accent-ink:#7A5F0F;
-  --shadow:0 1px 2px rgba(25,27,28,.05), 0 8px 24px -12px rgba(25,27,28,.14);
-  --step-0:1.0rem; --step-1:1.19rem; --step-2:1.5rem; --step-3:2.0rem; --step-4:2.9rem;
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-600.woff2) format("woff2")}
+:root{--bg:#0c0d0f;--ink:#f3f3f1;--mut:#b4b6ba;--line:#3a3d43;--gold:#e0ac45;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1rem/1.6 Inter,system-ui,sans-serif;color:var(--ink);overflow-x:hidden}
+main,footer{max-width:67rem;margin:0 auto;padding:0 clamp(1.1rem,4vw,2.5rem)}
+a{color:inherit;text-underline-offset:.25em;text-decoration-color:#83868c}a:hover{text-decoration-color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;background:var(--gold);color:#111;padding:.5rem 1rem;z-index:9}
+.nb{white-space:nowrap}
+h1,h2,h3{font-weight:600;letter-spacing:-.015em;line-height:1.15;text-wrap:balance}
+.hero{padding:clamp(2.5rem,7vw,5rem) 0 2.5rem}.hero h1{font-size:clamp(2.4rem,7vw,3.75rem)}
+.sub{color:var(--mut);font-size:1.15rem;margin-top:.5rem}.ct{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:1.1rem}
+.sum{font-size:1.15rem;max-width:44rem;margin-top:1.6rem}
+nav h2{font-size:1rem;color:var(--gold);letter-spacing:0;margin-bottom:.7rem}
+nav ol{list-style:none}
+nav a{display:grid;grid-template-columns:3rem 1.8rem 5.75rem 1fr auto;gap:0 1.1rem;align-items:center;padding:.6rem 0;text-decoration:none;position:relative}
+nav a:before{content:"";position:absolute;top:0;right:0;left:4.1rem;border-top:1px solid var(--line)}nav .yr a:before{left:0;border-color:#6b6e75}nav li:last-child{border-bottom:1px solid #6b6e75}
+nav a:hover .t b{color:var(--gold)}
+nav .y{font-weight:600;font-variant-numeric:tabular-nums}nav .n{color:var(--gold);font-weight:600;font-variant-numeric:tabular-nums}
+nav img{width:100%;height:auto;border-radius:3px;display:block}nav b{font-weight:600;display:block}nav .t>span,nav .o>span{color:var(--mut);font-size:.92rem;display:block;line-height:1.45}nav .o{text-align:right;font-size:.95rem}nav .o b{font-weight:400}
+section{padding-top:clamp(4rem,9vw,6.5rem);scroll-margin-top:-2rem}
+section header{display:grid;grid-template-columns:auto 1fr auto;gap:0 1.1rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.no,section h2{font-size:clamp(1.55rem,4vw,2.1rem);line-height:1.15;font-weight:600}.no{color:var(--gold);font-variant-numeric:tabular-nums}
+section header p{color:var(--mut);margin-top:.3rem}.org{text-align:right}.org b{color:var(--ink);font-weight:600}
+.top{display:grid;grid-template-columns:1fr 20rem;gap:1.6rem 3rem;margin:1.4rem 0 1.8rem;align-items:start}
+.lead{font-weight:600;margin-bottom:.7rem;font-size:1.06rem}ul{list-style:none}ul li{padding-left:1.1rem;position:relative;margin-bottom:.5rem}ul li:before{content:"";position:absolute;left:0;top:.72em;width:.5rem;height:2px;background:var(--gold)}
+dl div{display:grid;grid-template-columns:7rem 1fr;gap:.6rem;padding:.5rem 0;border-bottom:1px solid var(--line);font-size:.94rem;line-height:1.45}dl div:first-child{border-top:1px solid var(--line)}dt{color:var(--mut)}
+.figs{display:grid;gap:1.1rem}.row{display:flex;gap:1.1rem;align-items:flex-start}.row>*{flex:var(--r) 1 0;min-width:0}
+figure img,figure svg{display:block;width:100%;height:auto;border-radius:3px}figcaption{text-wrap:balance;color:var(--mut);font-size:.875rem;line-height:1.45;padding-top:.5rem}
+.white svg{background:#fff}.white text{font:500 33px Inter,sans-serif;fill:#1b2230}
+.stack{display:grid;gap:1.4rem}.note{color:var(--mut);font-size:.9rem}.note b{color:var(--ink);font-weight:600}
+.small{max-width:46rem}
+.b2{background:#fff;border-radius:3px;aspect-ratio:4/3;display:flex;flex-direction:column;justify-content:center;overflow:hidden}.b2 img{border-radius:0}.lt{position:relative;height:1.35rem;color:#222;font-size:.78rem;line-height:1.35rem}.lt i{position:absolute;font-style:normal;transform:translateX(-50%);white-space:nowrap}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:1.1rem;align-items:start}
+.tab table{border-collapse:collapse;width:100%;font-size:.94rem;line-height:1.45}.tab th,.tab td{text-align:left;vertical-align:top;padding:.55rem .9rem .55rem 0;border-bottom:1px solid var(--line)}.tab th{color:var(--gold);font-weight:600;border-top:1px solid var(--line)}.tab td:first-child{font-weight:600}.tab p{color:var(--mut);font-size:.875rem;margin-top:.6rem}
+.surg{display:grid;grid-template-columns:minmax(0,27rem) 1fr;gap:2.5rem;align-items:start}.pin{position:relative}
+.pt,.leg li>b{width:1.7rem;height:1.7rem;border-radius:50%;background:var(--gold);color:#111;font-size:.9rem;font-weight:600;display:grid;place-items:center}.pt{position:absolute;transform:translate(-50%,-50%);border:2px solid #111}
+.leg p{margin-bottom:1.5rem}.leg h3{font-size:1rem;color:var(--gold);letter-spacing:0;margin-bottom:.9rem}.leg ol{list-style:none}.leg li{display:grid;grid-template-columns:1.7rem 1fr;gap:.9rem;margin-bottom:1rem}.leg div{color:var(--mut)}.leg strong{color:var(--ink);font-weight:600}
+.chart text{font-size:13px;fill:#c9cbcf;font-family:Inter,sans-serif}.chart .lb{fill:#f3f3f1}.gr{stroke:#2b2e33}.ax{stroke:#83868c;fill:none}.lm,.lf{fill:none;stroke-width:2}.lm{stroke:var(--gold)}.dm{fill:var(--gold)}.lf{stroke:#7fb2d9}.df{fill:#7fb2d9}.lf.fit{stroke:#a9acb1}.chart .tm{fill:var(--gold);font-weight:600}.chart .tf{fill:#7fb2d9;font-weight:600}.chart .dk{fill:#111;font-weight:600}.ring{fill:none;stroke:#fff;stroke-width:1.5}.halo{paint-order:stroke;stroke:#0c0d0f;stroke-width:7px}
+.back{margin-top:1.4rem;font-size:.92rem;color:var(--mut)}nav .o span{white-space:nowrap}
+footer{margin-top:5rem}footer div{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;padding:1.4rem 0 3rem;color:var(--mut);font-size:.92rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.tab td:last-child{padding-right:0}
+.top,.split,.surg{grid-template-columns:minmax(0,1fr)}.surg figure{max-width:27rem}
+.row{flex-direction:column}.row>*{flex:none;width:100%}.four{display:grid;grid-template-columns:1fr 1fr}.small{flex-direction:row;gap:.7rem}.small>*{flex:var(--r) 1 0;width:auto}.duo{flex-direction:row}.duo>*{flex:var(--r) 1 0;width:auto}.trio{flex-direction:row;flex-wrap:wrap}.trio>:first-child{flex:0 0 100%}.trio>*{flex:var(--r) 1 0;width:auto}.split figure{max-width:15rem}
+section header{grid-template-columns:auto 1fr}.org{grid-column:2;text-align:left}.org br{display:none}.org b:after{content:", ";font-weight:400}
+nav a{grid-template-columns:1.8rem 5rem 1fr;gap:.1rem .9rem;padding:.8rem 0}nav a:before,nav .yr a:before{left:0}nav .y{grid-column:1/-1;color:var(--mut)}nav .y:empty{display:none}nav a{align-items:start}nav .n{grid-row:2/4;line-height:1.5}nav img{grid-row:2/4;margin-top:.25rem}nav .y:empty~.n,nav .y:empty~img{grid-row:1/3}nav .o{text-align:left;grid-column:3;font-size:.92rem}nav .o b,nav .o span{display:inline!important}nav .o b:after{content:", "}nav .o b{color:var(--mut)}
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --ground:#131517; --surface:#1B1E21; --ink:#E9E7E1; --ink-2:#C0BDB6;
-    --muted:#918D85; --rule:#2E3237; --rule-2:#24282C; --accent:#D8B44A; --accent-ink:#E3C566;
-    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.6);
-  }
-}
-:root[data-theme="dark"]{
-  --ground:#131517; --surface:#1B1E21; --ink:#E9E7E1; --ink-2:#C0BDB6;
-  --muted:#918D85; --rule:#2E3237; --rule-2:#24282C; --accent:#D8B44A; --accent-ink:#E3C566;
-  --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.6);
-}
-*{box-sizing:border-box}
-body{
-  margin:0; background:var(--ground); color:var(--ink);
-  font-family:"Source Serif 4",Georgia,"Times New Roman",serif;
-  font-size:var(--step-0); line-height:1.62;
-  -webkit-font-smoothing:antialiased;
-}
-.wrap{max-width:62rem; margin:0 auto; padding:clamp(1.6rem,4vw,3.5rem) clamp(1.1rem,4vw,2.5rem) 4rem}
-a{color:var(--accent-ink); text-decoration:none; border-bottom:1px solid var(--rule)}
-a:hover{border-bottom-color:var(--accent)}
-a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body,html{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
-/* ---------- masthead ---------- */
-.mast{border-bottom:2px solid var(--ink); padding-bottom:1.4rem; margin-bottom:.9rem}
-.mast h1{
-  font-family:Chivo,"Helvetica Neue",Arial,sans-serif; font-weight:900;
-  font-size:clamp(2.1rem,7vw,var(--step-4)); line-height:1.02; letter-spacing:-.02em;
-  margin:0 0 .5rem; text-wrap:balance;
-}
-.mast .sub{
-  font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-  font-size:.78rem; letter-spacing:.09em; text-transform:uppercase;
-  color:var(--muted); margin:0;
-}
-.contact{
-  display:flex; flex-wrap:wrap; gap:.35rem 1.2rem; margin:1.3rem 0 0; padding:0; list-style:none;
-  font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:.8rem;
-}
-.contact a{border-bottom:1px solid var(--rule-2)}
-.focus{
-  font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:.72rem;
-  letter-spacing:.11em; text-transform:uppercase; color:var(--muted);
-  margin:0 0 3.2rem; padding-top:.7rem;
-}
-.focus b{color:var(--accent-ink); font-weight:500}
-
-/* ---------- record ---------- */
-.rec{display:grid; grid-template-columns:5.5rem 1fr; gap:0 1.8rem; padding:2.6rem 0; border-top:1px solid var(--rule)}
-.rec:first-of-type{border-top:none; padding-top:.6rem}
-.rail{display:flex; flex-direction:column; align-items:flex-start; gap:.15rem; position:sticky; top:1.5rem; align-self:start}
-.yr{
-  font-family:Chivo,sans-serif; font-weight:700; font-size:1.02rem;
-  letter-spacing:.02em; color:var(--ink);
-  font-variant-numeric:tabular-nums;
-}
-.idx{
-  font-family:"IBM Plex Mono",monospace; font-size:.7rem; letter-spacing:.14em;
-  color:var(--accent-ink);
-}
-.body h2{
-  font-family:Chivo,sans-serif; font-weight:700; font-size:clamp(1.35rem,3.4vw,var(--step-2));
-  line-height:1.16; letter-spacing:-.012em; margin:-.25rem 0 .45rem; text-wrap:balance;
-}
-.org{margin:0 0 1.15rem; font-size:.94rem; color:var(--ink-2)}
-.org strong{font-weight:600; color:var(--ink)}
-.dot{color:var(--rule); margin:0 .5rem}
-
-/* spec strip */
-.spec{
-  margin:0 0 1.25rem; padding:.85rem 1rem; background:var(--surface);
-  border:1px solid var(--rule-2); border-left:2px solid var(--accent);
-  display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:.3rem 1.6rem;
-  font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:.755rem; line-height:1.5;
-}
-.sp{display:flex; gap:.6rem; align-items:baseline}
-.sp dt{color:var(--muted); flex:0 0 auto; letter-spacing:.03em}
-.sp dd{margin:0; color:var(--ink-2); font-variant-numeric:tabular-nums}
-
-.desc{margin:0 0 1.5rem; max-width:38rem; color:var(--ink-2)}
-
-/* photos */
-.shots{display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:1.1rem}
-.shot{margin:0; display:flex; flex-direction:column; gap:.5rem}
-.shot img{
-  width:100%; height:21rem; object-fit:contain; display:block;
-  background:var(--rule-2); padding:.45rem;
-  border:1px solid var(--rule-2); box-shadow:var(--shadow);
-}
-.shot.wide{grid-column:1/-1}
-.shot.wide img{height:auto; object-fit:fill; padding:0}
-.shot.tall{max-width:24rem}
-.shot.tall img{height:26rem}
-.shot figcaption{
-  font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:.7rem; line-height:1.5;
-  color:var(--muted);
-}
-
-footer{
-  margin-top:3.4rem; padding-top:1.3rem; border-top:2px solid var(--ink);
-  font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:.75rem; color:var(--muted);
-  display:flex; flex-wrap:wrap; gap:.4rem 1.4rem;
-}
-@media (max-width:640px){
-  .rec{grid-template-columns:1fr; gap:.9rem}
-  .rail{flex-direction:row; align-items:baseline; gap:.7rem; position:static}
-  .shot.tall{max-width:none}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="mast">
-    <h1>Solel Marques</h1>
-    <p class="sub">Mechanical Engineering · UC Berkeley · Class of 2028</p>
-    <ul class="contact">
-      <li><a href="mailto:solel_marques@berkeley.edu">solel_marques@berkeley.edu</a></li>
-      <li><a href="tel:+13107453039">+1 (310) 745-3039</a></li>
-      <li><a href="https://linkedin.com/in/solel" target="_blank" rel="noopener">linkedin.com/in/solel</a></li>
-    </ul>
-  </header>
-  <p class="focus">Precision mechanical design <b>·</b> Embedded hardware <b>·</b> Robotics <b>·</b> Autonomous systems</p>
-
-  
-<article class="rec">
-  <div class="rail">
-    <span class="yr">2026</span>
-    <span class="idx">01</span>
-  </div>
-  <div class="body">
-    <h2>Big Mouth Billy Bass Voice Assistant</h2>
-    <p class="org"><strong>Animatronic Voice Assistant</strong><span class="dot">·</span>Personal Project</p>
-    <dl class="spec"><div class="sp"><dt>Compute</dt><dd>Raspberry Pi&nbsp;5 · Pi OS Lite</dd></div><div class="sp"><dt>Motor driver</dt><dd>TC1508A dual H-bridge</dd></div><div class="sp"><dt>Wake word</dt><dd>openWakeWord</dd></div><div class="sp"><dt>Voice</dt><dd>OpenAI Realtime API</dd></div><div class="sp"><dt>Service</dt><dd>systemd, starts on boot</dd></div></dl>
-    <p class="desc">Converted a Big Mouth Billy Bass novelty animatronic into a working voice assistant. Gutted the original fish and rebuilt the drive hardware from scratch — wiring the head, mouth, and tail motors through a TC1508A dual motor driver controlled by a Raspberry Pi running Pi OS Lite. Integrated the OpenAI Realtime API so the fish holds live spoken conversation, with motor actuation synchronized to speech output so the mouth tracks what it is saying. Added an openWakeWord backend so it triggers on a spoken wake word rather than a button press, and deployed the whole stack as systemd services so it comes up unattended on boot. Supports swappable personas — currently a Scottish and a French one.</p>
-    <div class="shots"><figure class="shot "><img src="images/billy-bass-internals.jpg" width="1050" height="1400" alt="Gutted base — original motor and linkage rewired through a TC1508A driver to a Raspberry Pi" loading="lazy"><figcaption>Gutted base — original motor and linkage rewired through a TC1508A driver to a Raspberry Pi</figcaption></figure><figure class="shot "><img src="images/billy-bass-assembled.jpg" width="853" height="1400" alt="Reassembled unit — wiring routed back through the original housing" loading="lazy"><figcaption>Reassembled unit — wiring routed back through the original housing</figcaption></figure></div>
-  </div>
-</article>
-
-<article class="rec">
-  <div class="rail">
-    <span class="yr">2026</span>
-    <span class="idx">02</span>
-  </div>
-  <div class="body">
-    <h2>Jetson Orin Nano Field Kit</h2>
-    <p class="org"><strong>AI-Powered Vision Camera System</strong><span class="dot">·</span>Imply+Infer AI · Jan – Apr 2026</p>
-    <dl class="spec"><div class="sp"><dt>Compute</dt><dd>NVIDIA Jetson Orin Nano</dd></div><div class="sp"><dt>Optics</dt><dd>Dual-camera stereo head</dd></div><div class="sp"><dt>Enclosure</dt><dd>3D-printed, designed in Onshape</dd></div><div class="sp"><dt>Thermal</dt><dd>Active cooling, sealed I/O</dd></div><div class="sp"><dt>Service</dt><dd>Tool-free field serviceability</dd></div></dl>
-    <p class="desc">Engineered a market-ready, portable AI vision camera product built around the NVIDIA Jetson Orin Nano compute platform. Designed the custom 3D-printed enclosure in Onshape with emphasis on thermal management, cable routing, structural rigidity, and manufacturing scalability. Integrated the compute module with the computer vision pipeline for real-time inference at the edge.</p>
-    <div class="shots"><figure class="shot "><img src="images/jetson-compute-bay.jpg" width="799" height="1066" alt="Internal compute bay — Jetson Orin Nano, I/O routing" loading="lazy"><figcaption>Internal compute bay — Jetson Orin Nano, I/O routing</figcaption></figure><figure class="shot "><img src="images/jetson-assembled.jpg" width="799" height="1066" alt="Assembled unit — stereo camera head and active cooling" loading="lazy"><figcaption>Assembled unit — stereo camera head and active cooling</figcaption></figure></div>
-  </div>
-</article>
-
-<article class="rec">
-  <div class="rail">
-    <span class="yr">2025</span>
-    <span class="idx">03</span>
-  </div>
-  <div class="body">
-    <h2>Autonomous Surgical Robot</h2>
-    <p class="org"><strong>Precision End-Effector Design</strong><span class="dot">·</span>Horizon Surgical Systems · May – Jul 2025</p>
-    <dl class="spec"><div class="sp"><dt>Degrees of freedom</dt><dd>5</dd></div><div class="sp"><dt>Target repeatability</dt><dd>Sub-millimeter</dd></div><div class="sp"><dt>Mechanism</dt><dd>Flexure joints, precision bearings, actuated linkages</dd></div><div class="sp"><dt>CAD</dt><dd>SolidWorks · Onshape</dd></div><div class="sp"><dt>Application</dt><dd>Cataract surgery</dd></div></dl>
-    <p class="desc">Contributed to the development of an autonomous robotic platform for high-precision cataract surgery. Designed and validated a multi-body end-effector enabling five degrees of freedom — integrating flexure joints, precision bearings, and actuated linkages optimized for sub-millimeter repeatability. Built full 3D CAD environments for motion planning and collision detection, and presented design tradeoffs and system architecture to cross-functional engineering teams. Every component was designed knowing that mechanical failure in this context has direct patient consequences.</p>
-    <div class="shots"><figure class="shot tall"><img src="images/surgical-end-effector.jpg" width="900" height="1600" alt="5-DoF end-effector assembly — precision wrist mechanism" loading="lazy"><figcaption>5-DoF end-effector assembly — precision wrist mechanism</figcaption></figure></div>
-  </div>
-</article>
-
-<article class="rec">
-  <div class="rail">
-    <span class="yr">2023</span>
-    <span class="idx">04</span>
-  </div>
-  <div class="body">
-    <h2>Autonomous Surface Vehicle “Joli Roger”</h2>
-    <p class="org"><strong>Unmanned Surface Vehicle, H4O Program</strong><span class="dot">·</span>UC San Diego COSMOS · Jun – Jul 2023</p>
-    <dl class="spec"><div class="sp"><dt>Flight controller</dt><dd>Matek H743</dd></div><div class="sp"><dt>Positioning</dt><dd>M80 Pro GPS</dd></div><div class="sp"><dt>Telemetry</dt><dd>SiK radios</dd></div><div class="sp"><dt>Vision</dt><dd>ESP32-CAM, trained on plastic debris</dd></div><div class="sp"><dt>Propulsion</dt><dd>Dual underwater thrusters</dd></div><div class="sp"><dt>Routing</dt><dd>Mission Planner waypoints</dd></div></dl>
-    <p class="desc">Designed and built a fully autonomous surface vessel capable of real-time object detection and autonomous GPS-waypoint navigation. Fabricated all mounts, cable glands, and enclosure fixtures in-house, including a waterproof electronics bay. The vessel completed autonomous lake navigation and object detection in final demonstration.</p>
-    <div class="shots"><figure class="shot "><img src="images/asv-thruster-mounts.jpg" width="800" height="600" alt="Thruster mounts on hull underside" loading="lazy"><figcaption>Thruster mounts on hull underside</figcaption></figure><figure class="shot "><img src="images/asv-electronics-bay.jpg" width="799" height="1066" alt="Waterproof electronics bay — controller, GPS, battery" loading="lazy"><figcaption>Waterproof electronics bay — controller, GPS, battery</figcaption></figure><figure class="shot wide"><img src="images/asv-testing.jpg" width="1100" height="619" alt="GPS route, lake test, ESP32 detection output, and pool trial" loading="lazy"><figcaption>GPS route, lake test, ESP32 detection output, and pool trial</figcaption></figure></div>
-  </div>
-</article>
-
-<article class="rec">
-  <div class="rail">
-    <span class="yr">2022</span>
-    <span class="idx">05</span>
-  </div>
-  <div class="body">
-    <h2>Electric Go-Kart “Black Mamba Racing”</h2>
-    <p class="org"><strong>1st Place — Speed &amp; Overall Design</strong><span class="dot">·</span>UCLA Engineering Design Summer Institute · Jun – Jul 2022</p>
-    <dl class="spec"><div class="sp"><dt>Chassis</dt><dd>Aluminum extrusion, custom T/L/X gussets</dd></div><div class="sp"><dt>Drivetrain</dt><dd>Dual Turnigy motors, belt gearbox</dd></div><div class="sp"><dt>Brakes</dt><dd>Machined plates, printed calipers (4 revisions)</dd></div><div class="sp"><dt>Steering</dt><dd>Triangulated, tie rods and uprights</dd></div><div class="sp"><dt>Race time</dt><dd>23.31 s</dd></div><div class="sp"><dt>Result</dt><dd>1st — speed and overall design</dd></div></dl>
-    <p class="desc">Designed and built a fully functional electric go-kart from a blank table, winning 1st place in both speed and overall design. The chassis uses aluminum extrusions connected by custom gussets, all modeled in SolidWorks from initial concept through final assembly. The steering wheel, motor mounts, seat bracket, and brake hardware were custom-designed in CAD and 3D-printed.</p>
-    <div class="shots"><figure class="shot wide"><img src="images/go-kart-cad.jpg" width="1100" height="619" alt="CAD chassis evolution — frame, wheel accommodation, beam supports, steering, drivetrain" loading="lazy"><figcaption>CAD chassis evolution — frame, wheel accommodation, beam supports, steering, drivetrain</figcaption></figure><figure class="shot "><img src="images/go-kart-assembly.jpg" width="800" height="600" alt="Chassis and drivetrain mid-assembly" loading="lazy"><figcaption>Chassis and drivetrain mid-assembly</figcaption></figure><figure class="shot "><img src="images/go-kart-race-day.jpg" width="800" height="600" alt="Race day — 1st place finish" loading="lazy"><figcaption>Race day — 1st place finish</figcaption></figure></div>
-  </div>
-</article>
-
-<article class="rec">
-  <div class="rail">
-    <span class="yr">2024</span>
-    <span class="idx">06</span>
-  </div>
-  <div class="body">
-    <h2>Power-Generating Wind Turbine</h2>
-    <p class="org"><strong>Structural &amp; Aerodynamic Model</strong><span class="dot">·</span>UC Berkeley ME 26 · Fall 2024</p>
-    <dl class="spec"><div class="sp"><dt>Rotor</dt><dd>3 blades · 4° twist · 8–12° AoA</dd></div><div class="sp"><dt>Tower</dt><dd>Three-leaf lattice</dd></div><div class="sp"><dt>Material</dt><dd>ABS, 70% infill (FDM)</dd></div><div class="sp"><dt>Peak output</dt><dd>129.8 mW @ 25 mph</dd></div><div class="sp"><dt>Stiffness</dt><dd>2.26 mm/kg at 1 kg load</dd></div><div class="sp"><dt>Analysis</dt><dd>FEA, E = 2×10⁹ N/m²</dd></div></dl>
-    <p class="desc">Designed and fabricated a scale model wind turbine as part of a five-person Berkeley ME team. Performed FEA to predict structural deflection under lateral load, then printed, assembled, and physically tested the turbine for power generation and deflection. The FEA-to-physical discrepancy was analyzed and attributed to FDM layer anisotropy — the simulation assumes an isotropic solid casting, while the printed part is bonded layers that fail earlier under bending.</p>
-    <div class="shots"><figure class="shot "><img src="images/wind-turbine-prototype.jpg" width="799" height="1066" alt="Physical prototype during anemometer testing" loading="lazy"><figcaption>Physical prototype during anemometer testing</figcaption></figure><figure class="shot "><img src="images/wind-turbine-fea.jpg" width="800" height="1034" alt="FEA setup — fixed support at tower base, load applied to inner motor casing" loading="lazy"><figcaption>FEA setup — fixed support at tower base, load applied to inner motor casing</figcaption></figure><figure class="shot "><img src="images/wind-turbine-power.jpg" width="800" height="1034" alt="Power generation test — voltage vs. current across load resistances" loading="lazy"><figcaption>Power generation test — voltage vs. current across load resistances</figcaption></figure><figure class="shot "><img src="images/wind-turbine-deflection.jpg" width="800" height="1034" alt="Force vs. deflection — experimental stiffness against theoretical FEA prediction" loading="lazy"><figcaption>Force vs. deflection — experimental stiffness against theoretical FEA prediction</figcaption></figure></div>
-  </div>
-</article>
-
-  <footer>
-    <span>Six projects, 2022 – 2026</span>
-    <span>Updated September 2026</span>
-  </footer>
-</div>
-
-</body></html>
+<a class="skip" href="#projects">Skip to projects</a>
+<main>
+<header class="hero"><h1>Solel Marques</h1><p class="sub">Mechanical Engineering, UC Berkeley, Class of 2028</p>
+<p class="ct"><a href="mailto:solel_marques@berkeley.edu">solel_marques@berkeley.edu</a><a href="tel:+13107453039">+1 (310) 745-3039</a><a href="https://www.linkedin.com/in/solel">linkedin.com/in/solel</a><a href="Solel_Marques_Engineering_Portfolio.pdf">Portfolio PDF (3 MB)</a></p>
+<p class="sum">I take mechanical hardware from CAD through analysis, prototype and test. I have interned on subsea hardware at OceanWell, surgical robotics at Horizon Surgical Systems and vision-camera hardware at Imply+Infer AI.</p></header>
+<nav id="projects" aria-label="Projects"><h2>Projects by year</h2><ol><li class="yr"><a href="#robotic-arm"><span class="y">2026</span><span class="n">01</span><img src="images/thumb-robotic-arm.jpg" width="280" height="190" alt=""><span class="t"><b>Robotic Arm for EMG Control</b><span>Ansys FEA of a printed arm: servos limit it, not plastic</span></span><span class="o"><b>Neurotech at Cal</b><span>Fall 2026 – Present</span></span></a></li><li class=""><a href="#auto-belay"><span class="y"></span><span class="n">02</span><img src="images/thumb-auto-belay.jpg" width="280" height="190" alt=""><span class="t"><b>Electronic Auto-Belay</b><span>Wearable enclosure for a fall-detecting belay prototype</span></span><span class="o"><b>UC Berkeley, ME 100</b><span>Fall 2026</span></span></a></li><li class=""><a href="#air-separator"><span class="y"></span><span class="n">03</span><img src="images/thumb-air-separator.jpg" width="280" height="190" alt=""><span class="t"><b>Subsea Air Separator</b><span>Removes air from pump feed water; deployed at 300 m</span></span><span class="o"><b>OceanWell</b><span>Jun – Sep 2026</span></span></a></li><li class=""><a href="#billy-bass"><span class="y"></span><span class="n">04</span><img src="images/thumb-billy-bass.jpg" width="280" height="190" alt=""><span class="t"><b>Billy Bass Voice Assistant</b><span>Animatronic fish rebuilt with voice control</span></span><span class="o"><b>Personal project</b><span>Jun 2026</span></span></a></li><li class=""><a href="#jetson-kit"><span class="y"></span><span class="n">05</span><img src="images/thumb-jetson-kit.jpg" width="280" height="190" alt=""><span class="t"><b>Jetson Orin Nano Field Kit</b><span>3D-printed, fan-cooled enclosure for a stereo camera</span></span><span class="o"><b>Imply+Infer AI</b><span>Jan – Apr 2026</span></span></a></li><li class="yr"><a href="#surgical-robot"><span class="y">2025</span><span class="n">06</span><img src="images/thumb-surgical-robot.jpg" width="280" height="190" alt=""><span class="t"><b>Autonomous Surgical Robot</b><span>Tool bracket and stage mount for a cataract robot</span></span><span class="o"><b>Horizon Surgical Systems</b><span>May – Jul 2025</span></span></a></li><li class="yr"><a href="#wind-turbine"><span class="y">2024</span><span class="n">07</span><img src="images/thumb-wind-turbine.jpg" width="280" height="190" alt=""><span class="t"><b>Power-Generating Wind Turbine</b><span>Load-tested tower: 2.5× as flexible as its FEA predicted</span></span><span class="o"><b>UC Berkeley, ME 26</b><span>Fall 2024</span></span></a></li><li class="yr"><a href="#surface-vehicle"><span class="y">2023</span><span class="n">08</span><img src="images/thumb-surface-vehicle.jpg" width="280" height="190" alt=""><span class="t"><b>Autonomous Surface Vehicle</b><span>GPS-guided boat that ran a lake course</span></span><span class="o"><b>UC San Diego COSMOS</b><span>Jun – Jul 2023</span></span></a></li><li class="yr"><a href="#go-kart"><span class="y">2022</span><span class="n">09</span><img src="images/thumb-go-kart.jpg" width="280" height="190" alt=""><span class="t"><b>Electric Go-Kart</b><span>1st in speed and design; I did steering and brakes</span></span><span class="o"><b>UCLA Engineering</b><span>Jun – Jul 2022</span></span></a></li></ol></nav>
+<section id="robotic-arm" aria-labelledby="h-robotic-arm"><header><span class="no">01</span><div><h2 id="h-robotic-arm">Robotic Arm for EMG Control</h2><p>Project manager and structural analysis (team of 8)</p></div><p class="org"><b>Neurotech at Cal</b><br><span class="nb">Fall 2026 – Present</span></p></header>
+<div class="top"><div><p class="lead">Desk-mounted arm and three-finger hand, to be driven by muscle (EMG) signals. I lead the build and ran the structural analysis.</p><ul><li>When the budget fell from $2,500 to about $800, I moved the team from a commercial arm to the open-source AM-ARM200, with about $400 in parts.</li><li>Ran static FEA in Ansys on every printed arm part in the worst pose: arm level, holding the hand and a 1 lb payload. Reaction forces matched my hand calculations.</li><li>Away from a 13.8 MPa peak at the base’s rigid constraint, the lowest safety factor was 4.9. The servos are the limit: the shoulder needs 3× its rated torque, so we will limit pose and payload.</li><li>All arm parts are printed and assembly is under way. Powered motion and EMG control come next.</li></ul></div><dl><div><dt>My part</dt><dd>Lead, arm selection, FEA, torque analysis</dd></div><div><dt>Arm</dt><dd>AM-ARM200, 6 DOF (open source)</dd></div><div><dt>Hand</dt><dd>Westwood EN02-OP, 7 DOF (open source)</dd></div><div><dt>Material</dt><dd>PLA, FDM</dd></div><div><dt>Strength used</dt><dd>25 MPa, across layers (assumed)</dd></div><div><dt>Status</dt><dd>Parts printed, in assembly</dd></div></dl></div>
+<div class="figs"><div class="row "><figure style="--r:2.706"><a href="images/arm-pose.jpg"><img src="images/arm-pose.jpg" width="1380" height="510" loading="lazy" alt="Render of the 6-axis arm and three-finger hand held out level"></a><figcaption>Arm and hand in the analysis pose</figcaption></figure><figure class="" style="--r:2.030"><svg role="img" aria-label="Bar chart: shoulder needs 6.6 N·m against 2.2 rated, elbow 4.2 against 2.2, wrist 1.7 against 1.0" class="chart" viewBox="0 0 430 212"><path d="M70.0 28V172" class="gr"/><text x="70.0" y="189" text-anchor="middle">0</text><path d="M119.4 28V172" class="gr"/><text x="119.4" y="189" text-anchor="middle">1</text><path d="M168.9 28V172" class="gr"/><text x="168.9" y="189" text-anchor="middle">2</text><path d="M218.3 28V172" class="gr"/><text x="218.3" y="189" text-anchor="middle">3</text><path d="M267.7 28V172" class="gr"/><text x="267.7" y="189" text-anchor="middle">4</text><path d="M317.1 28V172" class="gr"/><text x="317.1" y="189" text-anchor="middle">5</text><path d="M366.6 28V172" class="gr"/><text x="366.6" y="189" text-anchor="middle">6</text><path d="M416.0 28V172" class="gr"/><text x="416.0" y="189" text-anchor="middle">7</text><rect x="70" y="7" width="10" height="10" class="dm"/><text x="85" y="16.5">Needed, arm level</text><rect x="215" y="7" width="10" height="10" class="df"/><text x="230" y="16.5">Servo rating</text><text x="62" y="57" text-anchor="end" class="lb">Shoulder</text><rect x="70" y="34" width="326.2" height="17" class="dm"/><text x="390.2" y="47" class="dk" text-anchor="end">6.6</text><rect x="70" y="53" width="108.7" height="17" class="df"/><text x="184.7" y="66" class="lb" text-anchor="start">2.2</text><text x="62" y="104" text-anchor="end" class="lb">Elbow</text><rect x="70" y="81" width="207.6" height="17" class="dm"/><text x="283.6" y="94" class="lb" text-anchor="start">4.2</text><rect x="70" y="100" width="108.7" height="17" class="df"/><text x="184.7" y="113" class="lb" text-anchor="start">2.2</text><text x="62" y="151" text-anchor="end" class="lb">Wrist</text><rect x="70" y="128" width="84.0" height="17" class="dm"/><text x="160.0" y="141" class="lb" text-anchor="start">1.7</text><rect x="70" y="147" width="49.4" height="17" class="df"/><text x="125.4" y="160" class="lb" text-anchor="start">1.0</text><path d="M70 28V172H416" class="ax"/><text x="243.0" y="206" text-anchor="middle" class="lb">Holding torque (N·m)</text></svg><figcaption>Torque to hold the pose, against each servo’s rating at 12 V</figcaption></figure></div><p class="note"><b>Ansys results. Colors show deflection, not stress.</b> Stresses are part maximums, except the base, which is local to its servo. The lowest safety factor is in the rotation bracket (5.1 MPa, not shown).</p><div class="row "><figure style="--r:1.000"><a href="images/arm-fea-wrist.jpg"><img src="images/arm-fea-wrist.jpg" width="680" height="680" loading="lazy" alt="Ansys deflection plot of the wrist and hand mount"></a><figcaption>Wrist and mount: 0.16 mm deflection, 3.8 MPa stress</figcaption></figure><figure style="--r:1.000"><a href="images/arm-fea-shoulder.jpg"><img src="images/arm-fea-shoulder.jpg" width="810" height="810" loading="lazy" alt="Ansys deflection plot of the shoulder link"></a><figcaption>Shoulder link: 0.25 mm deflection, 5.0 MPa stress</figcaption></figure><figure style="--r:1.000"><a href="images/arm-fea-base.jpg"><img src="images/arm-fea-base.jpg" width="750" height="750" loading="lazy" alt="Ansys deflection plot of the arm base"></a><figcaption>Base: 0.58 mm deflection, 3–5 MPa stress at servo</figcaption></figure></div></div><p class="back"><a href="#projects">Back to projects</a></p></section>
+<section id="auto-belay" aria-labelledby="h-auto-belay"><header><span class="no">02</span><div><h2 id="h-auto-belay">Electronic Auto-Belay</h2><p>Climber-device enclosure design (team of 3)</p></div><p class="org"><b>UC Berkeley, ME 100</b><br><span class="nb">Fall 2026</span></p></header>
+<div class="top"><div><p class="lead">Scale-model belay system that detects a climber’s fall and locks the rope, built with two ESP32 microcontrollers.</p><ul><li>I designed the enclosure worn by the climber. It packages the ESP32, IMU, barometer and battery.</li><li>It has a display window, <span class="nb">USB-C</span> charging cutout, strap slots and a lid held by M3 screws in counterbored holes.</li><li>The belay unit reads rope travel with a rotary encoder and stops the rope with a servo-actuated, self-locking cam.</li><li>We demonstrated the working prototype in a functionality check and live presentation. It is a scale model, not rated for real falls. I also ordered the parts.</li></ul></div><dl><div><dt>My part</dt><dd>Climber-device enclosure</dd></div><div><dt>Sensing</dt><dd>IMU, barometer, rotary encoder</dd></div><div><dt>Alerts</dt><dd>Haptic and visual</dd></div><div><dt>Rope lock</dt><dd>Servo-actuated cam</dd></div><div><dt>Slack <span class="nb">take-up</span></dt><dd>Constant-force spring</dd></div></dl></div>
+<div class="figs"><div class="row "><figure style="--r:1.088"><a href="images/belay-closed.jpg"><img src="images/belay-closed.jpg" width="508" height="467" loading="lazy" alt="Labeled CAD of the climber enclosure with its lid on"></a><figcaption>Climber-device enclosure, closed (my design)</figcaption></figure><figure style="--r:0.912"><a href="images/belay-open.jpg"><img src="images/belay-open.jpg" width="426" height="467" loading="lazy" alt="Labeled CAD of the climber enclosure with its lid off"></a><figcaption>Climber-device enclosure, open (my design)</figcaption></figure></div><div class="row "><figure style="--r:1.333"><div class="b2"><div class="lt"><i style="left:21.5%">Cam</i><i style="left:43.3%">Spring</i><i style="left:81%">Rope spool</i></div><a href="images/belay-cad.jpg"><img src="images/belay-cad.jpg" width="688" height="418" loading="lazy" alt="CAD of the belay unit with cam, spring, rope spool, encoder and anchor"></a><div class="lt"><i style="left:23.5%">Encoder</i><i style="left:48%">Anchor</i></div></div><figcaption>Belay unit CAD (team design)</figcaption></figure><figure style="--r:1.333"><a href="images/belay-device.jpg"><img src="images/belay-device.jpg" width="1400" height="1050" loading="lazy" alt="Climber device with display, IMU, battery and ESP32 on a perfboard"></a><figcaption>Climber device, lid off</figcaption></figure><figure style="--r:1.333"><a href="images/belay-unit.jpg"><img src="images/belay-unit.jpg" width="1400" height="1050" loading="lazy" alt="Printed belay unit with rope, spool and cam"></a><figcaption>Belay unit prototype (team design)</figcaption></figure></div></div><p class="back"><a href="#projects">Back to projects</a></p></section>
+<section id="air-separator" aria-labelledby="h-air-separator"><header><span class="no">03</span><div><h2 id="h-air-separator">Subsea Air Separator</h2><p>Engineering intern, design and test</p></div><p class="org"><b>OceanWell</b><br><span class="nb">Jun – Sep 2026</span></p></header>
+<div class="top"><div><p class="lead">Separator that removes air bubbles before they reach the pump in a subsea desalination system. It is now in production units rated to 500 m and deployed at 300 m.</p><ul><li>Sized the 4 in chamber so bubbles outrun the water: at 4 GPM water sinks at about 0.03 m/s (flow divided by area), while a 1 mm bubble rises at about 0.10 m/s.</li><li>Single-phase CFD of an early 3 in version showed the fastest flow stays near the inlet.</li><li>Built 3 bench prototypes. Each new one targeted the last one’s failure. I machined and 3D-printed the parts and applied GD&amp;T to the drawings.</li></ul></div><dl><div><dt>My part</dt><dd>Separator design, CFD, prototypes, bench tests</dd></div><div><dt>Depth</dt><dd>500 m rated (about 50 bar), 300 m deployed</dd></div><div><dt>Chamber</dt><dd>4 in dia. × 14 in</dd></div><div><dt>Inlet</dt><dd>1 in, tangential</dd></div><div><dt>Tools</dt><dd>Onshape, SimScale</dd></div></dl></div>
+<div class="figs"><div class="row trio"><figure class="white" style="--r:0.872"><svg role="img" aria-label="Labeled cutaway of the separator" viewBox="32 -12 902 1034"><image href="images/separator-cutaway.jpg" x="235" y="0" width="500" height="1010"/><text x="226" y="173" text-anchor="end">Top</text><text x="226" y="207" text-anchor="end">coupling</text><text x="226" y="528" text-anchor="end">Coalescing</text><text x="226" y="562" text-anchor="end">screen</text><text x="226" y="725" text-anchor="end">Anti-vortex</text><text x="226" y="759" text-anchor="end">cap</text><text x="226" y="896" text-anchor="end">Bottom</text><text x="226" y="930" text-anchor="end">coupling</text><text x="744" y="94">Air vent</text><text x="744" y="128">3/8 in</text><text x="744" y="303">Tangential</text><text x="744" y="337">inlet, 1 in</text><text x="744" y="458">Chamber</text><text x="744" y="492">4 × 14 in</text><text x="744" y="819">Outlet</text><text x="744" y="853">3/4 in</text></svg><figcaption>Design model with clear test chamber</figcaption></figure><figure style="--r:0.750"><a href="images/separator-prototype.jpg"><img src="images/separator-prototype.jpg" width="768" height="1024" loading="lazy" alt="Clear separator prototype with side inlet hose and bottom outlet"></a><figcaption>Bench prototype 2</figcaption></figure><figure style="--r:0.478"><a href="images/separator-cfd.jpg"><img src="images/separator-cfd.jpg" width="340" height="711" loading="lazy" alt="CFD velocity plot of the early 3 inch chamber"></a><figcaption>CFD, 3 in (red: fastest)</figcaption></figure></div><div class="split"><figure style="--r:0.750"><a href="images/separator-inlet.jpg"><img src="images/separator-inlet.jpg" width="768" height="1024" loading="lazy" alt="View down the chamber showing the inlet elbow"></a><figcaption>Inlet elbow aims the flow along the wall</figcaption></figure><div class="tab"><table><tr><th>No.</th><th>Prototype</th><th>Result</th></tr><tr><td>1</td><td>Short chamber, side inlet, bottom outlet</td><td>Cleared large bubbles, but a vortex pulled air down the outlet</td></tr><tr><td>2</td><td>Longer chamber, 3D-printed <span class="nb">anti-vortex</span> cap</td><td>No visible vortex. Cleared bubbles of about 1 mm and up; microbubbles passed</td></tr><tr><td>3</td><td>Wire-mesh screen to merge microbubbles</td><td>No visible bubbles at the outlet</td></tr></table><p>Injected air, 4 GPM target (flow not measured), judged by eye. The model shows a perforated screen in place of the mesh.</p></div></div></div><p class="back"><a href="#projects">Back to projects</a></p></section>
+<section id="billy-bass" aria-labelledby="h-billy-bass"><header><span class="no">04</span><div><h2 id="h-billy-bass">Billy Bass Voice Assistant</h2><p>Hardware rebuild and integration</p></div><p class="org"><b>Personal project</b><br><span class="nb">Jun 2026</span></p></header>
+<div class="top"><div><p class="lead">Rebuilt a singing-fish toy as a voice assistant that holds live spoken conversations.</p><ul><li>Removed the original control board and rewired the head, tail and mouth motion through a dual H-bridge motor driver.</li><li>Runs on a Raspberry Pi 5. The open-source <span class="nb">billy-b-assistant</span> software handles the conversation (OpenAI Realtime API) and mouth sync.</li><li>Added wake-word activation with openWakeWord instead of pressing the button.</li><li>Set it up as a system service, so it starts on its own at <span class="nb">power-on</span>.</li></ul></div><dl><div><dt>My part</dt><dd>Rewiring, motor drive, wake word, setup</dd></div><div><dt>Compute</dt><dd>Raspberry Pi 5</dd></div><div><dt>Motor driver</dt><dd>TC1508A dual H-bridge</dd></div><div><dt>Voice</dt><dd>OpenAI Realtime API</dd></div><div><dt>Wake word</dt><dd>openWakeWord</dd></div><div><dt>Base software</dt><dd><span class="nb">billy-b-assistant</span> (open source)</dd></div></dl></div>
+<div class="figs"><div class="row duo"><figure style="--r:0.738"><a href="images/billy-internals.jpg"><img src="images/billy-internals.jpg" width="790" height="1070" loading="lazy" alt="Open fish base with motors, motor driver and Raspberry Pi"></a><figcaption>Open base: motors, driver and Raspberry Pi</figcaption></figure><figure style="--r:0.723"><a href="images/billy-assembled.jpg"><img src="images/billy-assembled.jpg" width="853" height="1180" loading="lazy" alt="Fish back on its plaque with wiring outside"></a><figcaption>Fish remounted, electronics still external</figcaption></figure></div></div><p class="back"><a href="#projects">Back to projects</a></p></section>
+<section id="jetson-kit" aria-labelledby="h-jetson-kit"><header><span class="no">05</span><div><h2 id="h-jetson-kit">Jetson Orin Nano Field Kit</h2><p>Engineering intern, enclosure design</p></div><p class="org"><b>Imply+Infer AI</b><br><span class="nb">Jan – Apr 2026</span></p></header>
+<div class="top"><div><p class="lead">Designed the enclosure for a portable AI vision camera built around an NVIDIA Jetson Orin Nano.</p><ul><li>Modeled a multi-part enclosure in Onshape, then 3D-printed and assembled it.</li><li>Cooled the compute module through a fan opening in the lid and slotted vents in the wall.</li><li>Mounted the board on corner supports, used threaded inserts for the lid screws, and routed power and data to panel-mount connectors.</li><li>Integrated the compute module with the computer vision pipeline for real-time object recognition on the device.</li></ul></div><dl><div><dt>My part</dt><dd>Enclosure design, print, assembly, integration</dd></div><div><dt>Compute</dt><dd>NVIDIA Jetson Orin Nano</dd></div><div><dt>Optics</dt><dd>Dual-camera stereo head</dd></div><div><dt>Enclosure</dt><dd>3D-printed, multi-part</dd></div><div><dt>Cooling</dt><dd>Fan opening, wall vents</dd></div><div><dt>CAD</dt><dd>Onshape</dd></div></dl></div>
+<div class="figs"><div class="row duo"><figure style="--r:0.752"><a href="images/jetson-bay.jpg"><img src="images/jetson-bay.jpg" width="590" height="785" loading="lazy" alt="Open purple enclosure with the Jetson board and cabling"></a><figcaption>Compute bay: Jetson board, cabling, connectors</figcaption></figure><figure style="--r:0.754"><a href="images/jetson-assembled.jpg"><img src="images/jetson-assembled.jpg" width="490" height="650" loading="lazy" alt="Assembled purple enclosure with stereo camera head"></a><figcaption>Stereo camera head, fan opening and vents</figcaption></figure></div></div><p class="back"><a href="#projects">Back to projects</a></p></section>
+<section id="surgical-robot" aria-labelledby="h-surgical-robot"><header><span class="no">06</span><div><h2 id="h-surgical-robot">Autonomous Surgical Robot</h2><p>Research intern, mechanical design (<span class="nb">3-person</span> mechanical team)</p></div><p class="org"><b>Horizon Surgical Systems</b><br><span class="nb">May – Jul 2025</span></p></header>
+<div class="top"><div><p class="lead">Designed two components for a cataract-surgery robot. The end-effector has a <span class="nb">sub-millimeter</span> positioning target.</p><ul><li>Designed the end-effector tool-holder bracket and the <span class="nb">X-axis</span> linear-stage mount, through 4 design iterations in 10 weeks.</li><li>Modeled and integrated the <span class="nb">5-DOF</span> joint assembly in SolidWorks and Onshape. A tolerance stack-up predicted ±0.20 mm at assembly.</li><li>Built a CAD workspace with head geometry and instruments, and checked motion for collisions. Minimum modeled clearance to the head and nearby tooling was 50 mm.</li><li>Compared 3 mechanical layouts on reach, stiffness and footprint. Presenting the trade-offs to the software and clinical teams led to the compact <span class="nb">X-stage</span> mount.</li></ul></div><dl><div><dt>My parts</dt><dd>Tool-holder bracket, <span class="nb">X-axis</span> stage mount</dd></div><div><dt>Motion</dt><dd>5 degrees of freedom</dd></div><div><dt>Accuracy target</dt><dd>Sub-millimeter</dd></div><div><dt>Stack-up</dt><dd>±0.20 mm (predicted)</dd></div><div><dt>Clearance</dt><dd>50 mm minimum (modeled)</dd></div><div><dt>CAD</dt><dd>SolidWorks, Onshape</dd></div></dl></div>
+<div class="figs"><div class="surg"><figure><div class="pin"><a href="images/surgical-arm.jpg"><img src="images/surgical-arm.jpg" width="840" height="1145" loading="lazy" alt="Surgical robot end-effector assembly with four numbered parts"></a><b class="pt" style="left:41.7%;top:10.5%">1</b><b class="pt" style="left:19.2%;top:17%">2</b><b class="pt" style="left:34.2%;top:56%">3</b><b class="pt" style="left:49.2%;top:80%">4</b></div></figure><div class="leg"><p>Numbers mark team hardware, not my own parts. I designed the tool-holder bracket and X-axis stage mount.</p><h3>End-effector assembly (team hardware)</h3><ol><li><b>1</b><div><strong>Clamp-lever joints</strong><br>Lock the support arm in position</div></li><li><b>2</b><div><strong>Rotary joint plate</strong><br>Shaft and coupling</div></li><li><b>3</b><div><strong>Wrist</strong><br>Carries the linear stage</div></li><li><b>4</b><div><strong>Linear stage</strong><br>Carriage on twin guide rods</div></li></ol></div></div></div><p class="back"><a href="#projects">Back to projects</a></p></section>
+<section id="wind-turbine" aria-labelledby="h-wind-turbine"><header><span class="no">07</span><div><h2 id="h-wind-turbine">Power-Generating Wind Turbine</h2><p>Structural and aerodynamic model (team of 5)</p></div><p class="org"><b>UC Berkeley, ME 26</b><br><span class="nb">Fall 2024</span></p></header>
+<div class="top"><div><p class="lead">Our team designed, printed and tested a scale-model turbine. I did the structural and aerodynamic model.</p><ul><li>Modeled the tower with a fixed base and a lateral load at the motor housing, then loaded the printed tower in 10 steps up to 9.8 N (1 kg).</li><li>The tower deflected 2.26 mm at full load, against 0.96 mm predicted (2.4×). Its fitted compliance was 2.5× the model’s.</li><li>The model’s solid, isotropic ABS is one likely cause, since the print was layered at 70% infill. The curves nearly agree at the first load, so material alone may not explain the gap.</li><li>Swept the electrical load at 25 mph wind and measured a peak output of 129.8 mW.</li></ul></div><dl><div><dt>My part</dt><dd>Structural and aerodynamic model</dd></div><div><dt>Rotor</dt><dd>3 blades, 4° twist</dd></div><div><dt>Tower</dt><dd>Three-leaf lattice</dd></div><div><dt>Material</dt><dd>ABS, FDM, 70% infill</dd></div><div><dt>FEA modulus</dt><dd>2 GPa, isotropic</dd></div><div><dt>Stiffness (fit)</dt><dd>4.1 N/mm measured, 10.2 N/mm FEA</dd></div><div><dt>Peak output</dt><dd>129.8 mW at 25 mph</dd></div></dl></div>
+<div class="figs"><div class="row "><figure style="--r:0.794"><a href="images/turbine.jpg"><img src="images/turbine.jpg" width="799" height="1006" loading="lazy" alt="Printed lattice-tower wind turbine on a bench"></a><figcaption>Printed turbine and anemometer</figcaption></figure><div class="stack" style="--r:.95"><figure class="" style="--r:2.030"><svg role="img" aria-label="Line chart: measured tip deflection reaches 2.26 mm at 9.8 N, FEA 0.96 mm" class="chart" viewBox="0 0 430 212"><path d="M54 166.0H416" class="gr"/><text x="47" y="170.0" text-anchor="end">0.0</text><path d="M54 135.2H416" class="gr"/><text x="47" y="139.2" text-anchor="end">0.5</text><path d="M54 104.4H416" class="gr"/><text x="47" y="108.4" text-anchor="end">1.0</text><path d="M54 73.6H416" class="gr"/><text x="47" y="77.6" text-anchor="end">1.5</text><path d="M54 42.8H416" class="gr"/><text x="47" y="46.8" text-anchor="end">2.0</text><path d="M54 12.0H416" class="gr"/><text x="47" y="16.0" text-anchor="end">2.5</text><text x="54.0" y="184" text-anchor="middle">0</text><text x="123.0" y="184" text-anchor="middle">2</text><text x="191.9" y="184" text-anchor="middle">4</text><text x="260.9" y="184" text-anchor="middle">6</text><text x="329.8" y="184" text-anchor="middle">8</text><text x="398.8" y="184" text-anchor="middle">10</text><path d="M54 12V166H416" class="ax"/><text x="235.0" y="205" text-anchor="middle" class="lb">Lateral force at motor housing (N)</text><text transform="translate(14 89.0) rotate(-90)" text-anchor="middle" class="lb">Tip deflection (mm)</text><path class="lm" d="M87.8 158.6L121.6 144.4L155.5 130.3L189.3 118.0L223.1 103.2L256.9 85.9L290.7 74.8L324.6 58.2L358.4 42.8L392.2 26.8"/><circle class="dm" cx="87.8" cy="158.6" r="3.4"/><circle class="dm" cx="121.6" cy="144.4" r="3.4"/><circle class="dm" cx="155.5" cy="130.3" r="3.4"/><circle class="dm" cx="189.3" cy="118.0" r="3.4"/><circle class="dm" cx="223.1" cy="103.2" r="3.4"/><circle class="dm" cx="256.9" cy="85.9" r="3.4"/><circle class="dm" cx="290.7" cy="74.8" r="3.4"/><circle class="dm" cx="324.6" cy="58.2" r="3.4"/><circle class="dm" cx="358.4" cy="42.8" r="3.4"/><circle class="dm" cx="392.2" cy="26.8" r="3.4"/><path class="lf" d="M87.8 159.8L121.6 154.3L155.5 148.1L189.3 142.6L223.1 136.4L256.9 130.3L290.7 124.7L324.6 118.6L358.4 112.4L392.2 106.9"/><circle class="df" cx="87.8" cy="159.8" r="3.4"/><circle class="df" cx="121.6" cy="154.3" r="3.4"/><circle class="df" cx="155.5" cy="148.1" r="3.4"/><circle class="df" cx="189.3" cy="142.6" r="3.4"/><circle class="df" cx="223.1" cy="136.4" r="3.4"/><circle class="df" cx="256.9" cy="130.3" r="3.4"/><circle class="df" cx="290.7" cy="124.7" r="3.4"/><circle class="df" cx="324.6" cy="118.6" r="3.4"/><circle class="df" cx="358.4" cy="112.4" r="3.4"/><circle class="df" cx="392.2" cy="106.9" r="3.4"/><text x="261" y="46" text-anchor="end" class="tm halo">Measured: 0.241 mm/N</text><text x="395" y="154" text-anchor="end" class="tf">FEA: 0.098 mm/N</text></svg><figcaption>Tower deflection under lateral load, measured and FEA</figcaption></figure><figure class="" style="--r:2.030"><svg role="img" aria-label="Scatter chart: generator voltage falls with current, peak 129.8 mW" class="chart" viewBox="0 0 430 212"><path d="M54 166.0H416" class="gr"/><text x="47" y="170.0" text-anchor="end">0.0</text><path d="M54 135.2H416" class="gr"/><text x="47" y="139.2" text-anchor="end">0.5</text><path d="M54 104.4H416" class="gr"/><text x="47" y="108.4" text-anchor="end">1.0</text><path d="M54 73.6H416" class="gr"/><text x="47" y="77.6" text-anchor="end">1.5</text><path d="M54 42.8H416" class="gr"/><text x="47" y="46.8" text-anchor="end">2.0</text><path d="M54 12.0H416" class="gr"/><text x="47" y="16.0" text-anchor="end">2.5</text><text x="54.0" y="184" text-anchor="middle">0</text><text x="126.4" y="184" text-anchor="middle">25</text><text x="198.8" y="184" text-anchor="middle">50</text><text x="271.2" y="184" text-anchor="middle">75</text><text x="343.6" y="184" text-anchor="middle">100</text><text x="416.0" y="184" text-anchor="middle">125</text><path d="M54 12V166H416" class="ax"/><text x="235.0" y="205" text-anchor="middle" class="lb">Current (mA)</text><text transform="translate(14 89.0) rotate(-90)" text-anchor="middle" class="lb">Voltage (V)</text><path class="lf fit" d="M54.0 19.4L389.9 101.6"/><circle class="dm" cx="54.0" cy="16.1" r="3.4"/><circle class="dm" cx="159.9" cy="49.2" r="3.4"/><circle class="dm" cx="174.1" cy="51.1" r="3.4"/><circle class="dm" cx="185.8" cy="53.7" r="3.4"/><circle class="dm" cx="188.0" cy="57.4" r="3.4"/><circle class="dm" cx="210.9" cy="59.0" r="3.4"/><circle class="dm" cx="230.9" cy="63.5" r="3.4"/><circle class="dm" cx="263.3" cy="67.6" r="3.4"/><circle class="dm" cx="287.0" cy="77.0" r="3.4"/><circle class="dm" cx="292.5" cy="73.2" r="3.4"/><circle class="dm" cx="312.8" cy="76.2" r="3.4"/><circle class="dm" cx="317.9" cy="90.5" r="3.4"/><circle class="dm" cx="334.3" cy="84.5" r="3.4"/><circle class="dm" cx="352.2" cy="90.1" r="3.4"/><circle class="dm" cx="367.8" cy="98.4" r="3.4"/><circle class="dm" cx="386.7" cy="107.8" r="3.4"/><circle cx="312.8" cy="76.2" r="7" class="ring"/><text x="317" y="62" class="tm" text-anchor="middle">Peak 129.8 mW</text></svg><figcaption>Generator output across load resistances at 25 mph (line: linear fit)</figcaption></figure></div></div></div><p class="back"><a href="#projects">Back to projects</a></p></section>
+<section id="surface-vehicle" aria-labelledby="h-surface-vehicle"><header><span class="no">08</span><div><h2 id="h-surface-vehicle">Autonomous Surface Vehicle</h2><p>“Joli Roger”: vehicle build and integration</p></div><p class="org"><b>UC San Diego COSMOS</b><br><span class="nb">Jun – Jul 2023</span></p></header>
+<div class="top"><div><p class="lead">Built an autonomous boat that follows GPS waypoints and detects floating plastic debris.</p><ul><li>Through-bolted two underwater thrusters to a bodyboard hull, with clear backing plates on the deck.</li><li>Fabricated the mounts and fixtures for a waterproof electronics bay and sealed its cable runs with glands.</li><li>Integrated the flight controller, GPS and telemetry radios, and set the route in Mission Planner.</li><li>Completed autonomous waypoint navigation on a lake and object detection in the final demonstration.</li></ul></div><dl><div><dt>My part</dt><dd>Vehicle build and integration</dd></div><div><dt>Propulsion</dt><dd>Two underwater thrusters</dd></div><div><dt>Controller</dt><dd>Matek H743</dd></div><div><dt>Positioning</dt><dd>M80 Pro GPS</dd></div><div><dt>Telemetry</dt><dd>SiK radios</dd></div><div><dt>Vision</dt><dd>ESP32-CAM; model trained on plastic debris</dd></div><div><dt>Routing</dt><dd>Mission Planner</dd></div></dl></div>
+<div class="figs"><div class="row "><figure style="--r:0.872"><a href="images/boat-deck.jpg"><img src="images/boat-deck.jpg" width="799" height="916" loading="lazy" alt="Bodyboard deck with electronics box and clear backing plates"></a><figcaption>Deck: electronics bay and backing plates</figcaption></figure><figure style="--r:1.333"><a href="images/boat-hull.jpg"><img src="images/boat-hull.jpg" width="800" height="600" loading="lazy" alt="Underside of the hull with two thrusters"></a><figcaption>Hull underside: two thrusters and fin</figcaption></figure></div><div class="row small"><figure style="--r:1.108"><a href="images/boat-route.jpg"><img src="images/boat-route.jpg" width="246" height="222" loading="lazy" alt="Satellite map with GPS waypoints"></a><figcaption>Planned GPS route</figcaption></figure><figure style="--r:1.289"><a href="images/boat-lake.jpg"><img src="images/boat-lake.jpg" width="281" height="218" loading="lazy" alt="Boat under way on a lake"></a><figcaption>Lake test</figcaption></figure><figure style="--r:1.028"><a href="images/boat-pool.jpg"><img src="images/boat-pool.jpg" width="224" height="218" loading="lazy" alt="Boat in a pool"></a><figcaption>Pool trial</figcaption></figure></div></div><p class="back"><a href="#projects">Back to projects</a></p></section>
+<section id="go-kart" aria-labelledby="h-go-kart"><header><span class="no">09</span><div><h2 id="h-go-kart">Electric Go-Kart</h2><p>Steering and brakes, “Black Mamba Racing” (Engineering Design Summer Institute)</p></div><p class="org"><b>UCLA Engineering</b><br><span class="nb">Jun – Jul 2022</span></p></header>
+<div class="top"><div><p class="lead">Electric go-kart designed and built from scratch. It placed 1st in both speed and overall design.</p><ul><li>I designed the Ackermann steering geometry, using tie rods and triangulated uprights.</li><li>I designed the bicycle-style disc brake, with machined plates and 3D-printed caliper clamps that took 4 revisions.</li><li>The team’s frame is aluminum extrusion joined by custom T, L and X gussets, modeled in SolidWorks from first concept to final assembly.</li><li>The team also designed and 3D-printed the steering wheel, motor mounts and seat bracket.</li></ul></div><dl><div><dt>My parts</dt><dd>Steering, brakes</dd></div><div><dt>Result</dt><dd>1st, speed and overall design</dd></div><div><dt>Steering</dt><dd>Ackermann, tie rods</dd></div><div><dt>Brakes</dt><dd>Disc, 4 caliper revisions</dd></div><div><dt>Drivetrain</dt><dd>Dual Turnigy motors, belt</dd></div><div><dt>CAD</dt><dd>SolidWorks</dd></div></dl></div>
+<div class="figs"><div class="row four"><figure style="--r:1.566"><a href="images/kart-1.jpg"><img src="images/kart-1.jpg" width="310" height="198" loading="lazy" alt="SolidWorks model: Frame and gussets"></a><figcaption>1. Frame and gussets</figcaption></figure><figure style="--r:1.677"><a href="images/kart-2.jpg"><img src="images/kart-2.jpg" width="332" height="198" loading="lazy" alt="SolidWorks model: Wheel cutouts, beams"></a><figcaption>2. Wheel cutouts, beams</figcaption></figure><figure style="--r:1.626"><a href="images/kart-3.jpg"><img src="images/kart-3.jpg" width="322" height="198" loading="lazy" alt="SolidWorks model: Floor and steering column"></a><figcaption>3. Floor and steering column</figcaption></figure><figure style="--r:1.537"><a href="images/kart-4.jpg"><img src="images/kart-4.jpg" width="332" height="216" loading="lazy" alt="SolidWorks model: Seat and steering wheel"></a><figcaption>4. Seat and steering wheel</figcaption></figure></div><div class="row "><figure style="--r:1.333"><a href="images/kart-assembly.jpg"><img src="images/kart-assembly.jpg" width="800" height="600" loading="lazy" alt="Go-kart chassis on a workbench"></a><figcaption>Assembly, showing the steering (brake not pictured)</figcaption></figure><figure style="--r:1.333"><a href="images/kart-race.jpg"><img src="images/kart-race.jpg" width="800" height="600" loading="lazy" alt="Finished go-kart on asphalt"></a><figcaption>Finished kart on race day</figcaption></figure></div></div><p class="back"><a href="#projects">Back to projects</a></p></section>
+</main>
+<footer><div><span>Solel Marques</span><a href="mailto:solel_marques@berkeley.edu">solel_marques@berkeley.edu</a></div></footer>
+</body>
+</html>
